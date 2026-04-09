@@ -141,13 +141,13 @@ pip install -r requirements.txt
 Пример:
 
 ```
-POSTGRES_DB=auth_db
-POSTGRES_USER=auth_user
-POSTGRES_PASSWORD=auth_password
+POSTGRES_DB=auth_system
+POSTGRES_USER=postgres
+POSTGRES_PASSWORD=postgres
 POSTGRES_HOST=db
 POSTGRES_PORT=5432
 
-SECRET_KEY=django-secret-key
+DJANGO_SECRET_KEY=django-secret-key
 ```
 
 ---
