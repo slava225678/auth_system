@@ -120,7 +120,7 @@ source venv/bin/activate
 Windows:
 
 ```bash
-python3.12 -m venv venv
+python3.XX -m venv venv
 source venv\Scripts\activate
 ```
 
