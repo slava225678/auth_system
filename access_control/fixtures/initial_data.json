@@ -1,0 +1,111 @@
+[
+  {
+    "model": "access_control.role",
+    "pk": 1,
+    "fields": {
+      "name": "admin",
+      "description": "Administrator role",
+      "created_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "access_control.role",
+    "pk": 2,
+    "fields": {
+      "name": "user",
+      "description": "Regular user role",
+      "created_at": "2025-01-01T00:00:00Z"
+    }
+  },
+
+  {
+    "model": "access_control.permission",
+    "pk": 1,
+    "fields": {
+      "resource": "users",
+      "action": "read"
+    }
+  },
+  {
+    "model": "access_control.permission",
+    "pk": 2,
+    "fields": {
+      "resource": "users",
+      "action": "update"
+    }
+  },
+  {
+    "model": "access_control.permission",
+    "pk": 3,
+    "fields": {
+      "resource": "users",
+      "action": "delete"
+    }
+  },
+  {
+    "model": "access_control.permission",
+    "pk": 4,
+    "fields": {
+      "resource": "mock_reports",
+      "action": "read"
+    }
+  },
+  {
+    "model": "access_control.permission",
+    "pk": 5,
+    "fields": {
+      "resource": "mock_orders",
+      "action": "read"
+    }
+  },
+
+  {
+    "model": "access_control.rolepermission",
+    "pk": 1,
+    "fields": {
+      "role": 1,
+      "permission": 1
+    }
+  },
+  {
+    "model": "access_control.rolepermission",
+    "pk": 2,
+    "fields": {
+      "role": 1,
+      "permission": 2
+    }
+  },
+  {
+    "model": "access_control.rolepermission",
+    "pk": 3,
+    "fields": {
+      "role": 1,
+      "permission": 3
+    }
+  },
+  {
+    "model": "access_control.rolepermission",
+    "pk": 4,
+    "fields": {
+      "role": 1,
+      "permission": 4
+    }
+  },
+  {
+    "model": "access_control.rolepermission",
+    "pk": 5,
+    "fields": {
+      "role": 1,
+      "permission": 5
+    }
+  },
+
+  {
+    "model": "access_control.rolepermission",
+    "pk": 6,
+    "fields": {
+      "role": 2,
+      "permission": 4
+    }
+  }
+]
